@@ -1,0 +1,41 @@
+/* Base commune */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1d2433;
+  background: #eef2f7;
+}
+header, main { max-width: 34rem; margin: 0 auto; }
+h1 { color: #17427a; }
+a { color: #17427a; }
+input, select, button {
+  font: inherit;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #5b6b85;
+  border-radius: 0.4rem;
+  background: #fff;
+  color: inherit;
+}
+button { cursor: pointer; }
+button:hover, button[aria-pressed="true"] { background: #17427a; color: #fff; }
+.erreur { color: #a3131f; }
+.resultat { font-size: 1.4rem; font-weight: bold; overflow-wrap: anywhere; }
+
+/* To-Do List */
+form { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+form label { width: 100%; }
+form input { flex: 1; min-width: 12rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+ul { padding: 0; list-style: none; }
+li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #b8c2d3;
+}
+li span { flex: 1; overflow-wrap: anywhere; }
+li.terminee span { text-decoration: line-through; color: #56627a; }
